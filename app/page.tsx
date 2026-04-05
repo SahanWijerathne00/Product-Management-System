@@ -15,7 +15,7 @@ export default function LandingPage() {
         }}
       >
         <h1 className="text-5xl font-bold mb-4 drop-shadow-lg">
-          Product Manager
+          Product Management System
         </h1>
 
         <p className="max-w-xl text-lg mb-6 drop-shadow">
